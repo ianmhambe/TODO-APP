@@ -15,9 +15,11 @@ HTML_TEMPLATE = '''
 </head>
 <body>
     <h1>To-Do List</h1>
+    <p>Welcome to mhambe to do list</p>
     <form method="POST" action="/add">
         <input type="text" name="task" placeholder="Enter a task" required>
         <button type="submit">Add Task</button>
+
     </form>
     <ul>
         {% for task in tasks %}
